@@ -50,13 +50,15 @@ const axel = {
 };
 ```
 
-- 🔭 Construyo **sistemas de gestión reales**: gestión territorial, tickets de soporte, backups en la nube.
-- 🛡️ Me formo en **ciberseguridad**: aplico *seguridad desde el diseño* en lo que desarrollo.
-- ☁️ Despliego y opero en **AWS, Google Cloud y Azure**, con contenedores (**Docker / Kubernetes**).
-- 📊 Trabajo con **datos**: pipelines **ETL**, data warehouse (tablas de hechos) y análisis de ventas.
-- 🤖 Integro **IA** en mis flujos de trabajo y proyectos.
-- 📣 Comparto contenido técnico en Instagram: **[@codedevskillshub](https://www.instagram.com/codedevskillshub)**.
-- 💬 Hablemos de: **Next.js, arquitectura limpia, cloud, data y seguridad**.
+| | |
+|:--|:--|
+| **Desarrollo** | Sistemas de gestión en producción: gestión territorial, soporte técnico por tickets y respaldo en la nube. |
+| **Seguridad** | Formación en Ingeniería en Ciberseguridad, con enfoque en seguridad desde el diseño. |
+| **Cloud** | Despliegue y operación en AWS, Google Cloud y Azure, con Docker y Kubernetes. |
+| **Datos** | Pipelines ETL, modelado de data warehouse y análisis de ventas. |
+| **IA** | Integración de inteligencia artificial en flujos de trabajo y proyectos. |
+| **Comunidad** | Contenido técnico en [@codedevskillshub](https://www.instagram.com/codedevskillshub). |
+| **Intereses** | Next.js · Clean Architecture · Cloud · Data · Seguridad |
 
 ---
 
